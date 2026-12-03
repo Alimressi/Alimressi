@@ -38,6 +38,21 @@ A multi-tenant QR menu and table-ordering platform that I built and run. **Six v
 </tr>
 </table>
 
+## 📊 Masa CRM — guest CRM for restaurants
+
+<a href="https://github.com/Alimressi/masa-crm"><img src="assets/masa-crm.jpg" alt="Masa CRM dashboard"></a>
+
+A CRM built around a restaurant's day: guests sorted into segments automatically (VIP, regular, new, at risk, lost), visit history and favourite dishes, a reservations board that refuses double bookings, cashback loyalty with tiers, stock alerts, and staff roles where hosts never see money.
+
+- Every server action checks the role again; every query is scoped to the venue from a signed session
+- No double bookings even under concurrent requests: a per-table lock inside a transaction
+- Money in integer qəpik, an append-only cashback ledger, and an audit log of every change
+- One-click demo as owner, manager or host, with four months of realistic data
+
+**Stack:** TypeScript · Next.js 16 · React 19 · Tailwind · Prisma · PostgreSQL
+
+[**Code and screenshots →**](https://github.com/Alimressi/masa-crm)
+
 ## 🍽 Restaurant websites
 
 Fast multilingual sites (AZ / RU / EN) with no build step — plain HTML, CSS and JavaScript.
@@ -86,7 +101,7 @@ Fast multilingual sites (AZ / RU / EN) with no build step — plain HTML, CSS an
 
 - **QR menu, turnkey** — a digital menu in AZ / RU / EN with ordering from the table, styled to your brand, plus printed QR table stands designed to match
 - **Restaurant websites** — fast, multilingual, with table booking
-- **Admin panels and business tools** — order boards and owner dashboards, like the ones inside QR Menu
+- **CRM and business systems** — guest base, reservations, loyalty, stock and staff roles, built around how your business works (like Masa CRM)
 
 ## 🧰 Stack
 
@@ -108,7 +123,7 @@ Fast multilingual sites (AZ / RU / EN) with no build step — plain HTML, CSS an
 ## 🚧 What's next
 
 - **Mobile app** — in progress, private for now
-- **Restaurant CRM** — guest base, order history from QR Menu, reservations and loyalty
+- **Masa CRM × QR Menu** — orders from the table flow straight into the guest profile
 
 ## 📫 Contact
 
