@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Full-stack developer · Baku, Azerbaijan</b><br>
-  I build web products that businesses use every day — QR menus, table ordering and multilingual websites for restaurants.
+  I build web products that businesses use every day — Web Application, QR menus, table ordering and multilingual websites for restaurants.
 </p>
 
 <p align="center">
