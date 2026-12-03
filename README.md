@@ -21,6 +21,7 @@
 
 A multi-tenant QR menu and table-ordering platform that I built and run. **Six venues in Baku use it every day.**
 
+- **Delivered turnkey:** the menu, its theme in the venue's brand, and printed QR table stands designed to match the venue's style
 - Guests scan the table QR, read the menu in **AZ / RU / EN** and order straight from the table
 - Staff see new orders within seconds and move them through *new → preparing → ready → paid*; guests can call a waiter
 - Every venue has its own admin panel and edits prices itself — the menu updates within a minute
@@ -80,6 +81,12 @@ Fast multilingual sites (AZ / RU / EN) with no build step — plain HTML, CSS an
 <td width="50%" valign="top"></td>
 </tr>
 </table>
+
+## 💼 What I do for businesses
+
+- **QR menu, turnkey** — a digital menu in AZ / RU / EN with ordering from the table, styled to your brand, plus printed QR table stands designed to match
+- **Restaurant websites** — fast, multilingual, with table booking
+- **Admin panels and business tools** — order boards and owner dashboards, like the ones inside QR Menu
 
 ## 🧰 Stack
 
