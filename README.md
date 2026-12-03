@@ -123,7 +123,6 @@ Fast multilingual sites (AZ / RU / EN) with no build step — plain HTML, CSS an
 ## 🚧 What's next
 
 - **Mobile app** — in progress, private for now
-- **Masa CRM × QR Menu** — orders from the table flow straight into the guest profile
 
 ## 📫 Contact
 
