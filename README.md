@@ -40,7 +40,7 @@ A multi-tenant QR menu and table-ordering platform that I built and run. **Six v
 
 ## 📊 Masa CRM — guest CRM for restaurants
 
-<a href="https://github.com/Alimressi/masa-crm"><img src="assets/masa-crm.jpg" alt="Masa CRM dashboard"></a>
+<a href="https://masa-crm-bay.vercel.app"><img src="assets/masa-crm.jpg" alt="Masa CRM dashboard"></a>
 
 A CRM built around a restaurant's day: guests sorted into segments automatically (VIP, regular, new, at risk, lost), visit history and favourite dishes, a reservations board that refuses double bookings, cashback loyalty with tiers, stock alerts, and staff roles where hosts never see money.
 
@@ -51,7 +51,7 @@ A CRM built around a restaurant's day: guests sorted into segments automatically
 
 **Stack:** TypeScript · Next.js 16 · React 19 · Tailwind · Prisma · PostgreSQL
 
-[**Code and screenshots →**](https://github.com/Alimressi/masa-crm)
+[**Live demo →**](https://masa-crm-bay.vercel.app) &nbsp;·&nbsp; [Code and screenshots →](https://github.com/Alimressi/masa-crm)
 
 ## 🍽 Restaurant websites
 
